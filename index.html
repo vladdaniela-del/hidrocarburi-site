@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hidrocarburi — Origine, Clasificare & Legislație</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<header class="site-header" id="header">
+  <div class="header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">⛽</span>
+      <span class="logo-text">Hidrocarburi</span>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <a href="#origine" class="nav-link">Origine</a>
+      <a href="#tipuri" class="nav-link">Tipuri</a>
+      <a href="#legislatie" class="nav-link">Legislație</a>
+      <a href="#galerie" class="nav-link">Galerie</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Deschide meniul">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-bg">
+      <img src="assets/img/hero-refinery-night.jpg" alt="Rafinărie luminată noaptea" class="hero-photo">
+      <div class="hero-photo-overlay"></div>
+      <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" class="hero-svg">
+        <defs>
+          <linearGradient id="flameGrad" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0%" stop-color="#ff5a1f"/>
+            <stop offset="55%" stop-color="#ff9a1f"/>
+            <stop offset="100%" stop-color="#ffd166" stop-opacity="0"/>
+          </linearGradient>
+          <radialGradient id="glowGrad" cx="50%" cy="100%" r="70%">
+            <stop offset="0%" stop-color="#ff7a1a" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#ff7a1a" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect x="0" y="0" width="1200" height="800" fill="url(#glowGrad)"/>
+        <!-- derrick silhouette -->
+        <g opacity="0.5" stroke="#ffb066" stroke-width="2" fill="none">
+          <path d="M780 780 L860 480 L940 780" />
+          <path d="M800 720 L920 720 M810 660 L910 660 M820 600 L900 600 M830 540 L890 540" />
+          <line x1="860" y1="480" x2="860" y2="400" />
+        </g>
+        <!-- flame -->
+        <path class="flame-path" d="M300 780 C270 680 340 640 320 560 C380 620 400 540 380 480 C460 540 470 660 420 720 C450 700 460 660 450 630 C480 690 470 750 410 780 Z" fill="url(#flameGrad)"/>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Ghid vizual & referință</p>
+      <h1 class="hero-title">Hidrocarburi</h1>
+      <p class="hero-subtitle">De la roca-sursă până la reglementare: originea geologică, clasificarea chimică și cadrul legislativ al hidrocarburilor.</p>
+      <div class="hero-actions">
+        <a href="#origine" class="btn btn-primary">Descoperă originea</a>
+        <a href="#legislatie" class="btn btn-ghost">Vezi legislația</a>
+      </div>
+    </div>
+    <a href="#origine" class="scroll-cue" aria-label="Derulează">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ORIGINE -->
+  <section class="section" id="origine">
+    <div class="section-inner">
+      <p class="section-kicker">01 — Geneza</p>
+      <h2 class="section-title">Originea hidrocarburilor</h2>
+      <p class="section-lead">Hidrocarburile nu apar instantaneu — sunt rezultatul unui proces geologic desfășurat pe zeci și sute de milioane de ani, în care materia organică este transformată treptat sub acțiunea presiunii, a căldurii și a timpului.</p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-num">01</div>
+          <div class="timeline-body">
+            <h3>Acumularea materiei organice</h3>
+            <p>Plancton, alge și resturi vegetale se depun pe fundul mărilor, oceanelor și lacurilor antice, amestecate cu sedimente fine, în medii sărace în oxigen care încetinesc descompunerea.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-num">02</div>
+          <div class="timeline-body">
+            <h3>Îngroparea și sedimentarea</h3>
+            <p>Straturi succesive de sedimente acoperă materia organică, formând roca-sursă. Odată cu adâncimea, presiunea și temperatura cresc constant.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-num">03</div>
+          <div class="timeline-body">
+            <h3>Diageneza — formarea kerogenului</h3>
+            <p>La adâncimi moderate, materia organică este transformată biochimic și termic în kerogen, precursorul solid al hidrocarburilor.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-num">04</div>
+          <div class="timeline-body">
+            <h3>Catageneza — „fereastra de petrol"</h3>
+            <p>Între aproximativ 60°C și 150°C, kerogenul se descompune termic (cracare) și generează petrol și gaze naturale. Peste acest interval, se formează predominant gaz.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-num">05</div>
+          <div class="timeline-body">
+            <h3>Migrarea</h3>
+            <p>Fiind mai ușoare decât apa din rocă, hidrocarburile migrează prin roci poroase și permeabile (roci-rezervor), deplasându-se pe verticală și orizontală.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-num">06</div>
+          <div class="timeline-body">
+            <h3>Captarea în zăcământ</h3>
+            <p>Migrarea se oprește la întâlnirea unei roci impermeabile (roca-capac), care blochează hidrocarburile într-o capcană structurală sau stratigrafică — astfel se formează zăcământul.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPURI -->
+  <section class="section section-alt" id="tipuri">
+    <div class="section-inner">
+      <p class="section-kicker">02 — Clasificare</p>
+      <h2 class="section-title">Tipuri de hidrocarburi</h2>
+      <p class="section-lead">Hidrocarburile se clasifică după natura legăturilor dintre atomii de carbon, ceea ce le determină reactivitatea și proprietățile fizico-chimice.</p>
+
+      <div class="type-grid">
+        <div class="type-card">
+          <svg class="mol-icon" viewBox="0 0 100 100"><g stroke="#ff9a1f" stroke-width="3" fill="none" stroke-linecap="round"><line x1="20" y1="70" x2="45" y2="50"/><line x1="45" y1="50" x2="75" y2="60"/><line x1="45" y1="50" x2="55" y2="25"/></g><circle cx="20" cy="70" r="7" fill="#ffb066"/><circle cx="45" cy="50" r="7" fill="#ffb066"/><circle cx="75" cy="60" r="7" fill="#ffb066"/><circle cx="55" cy="25" r="7" fill="#ffb066"/></svg>
+          <h3>Alcani <span>(saturate)</span></h3>
+          <p>Legături simple C–C. Formulă generală C<sub>n</sub>H<sub>2n+2</sub>. Ex: metan (CH₄), etan, propan, butan — componente de bază ale gazului natural.</p>
+        </div>
+        <div class="type-card">
+          <svg class="mol-icon" viewBox="0 0 100 100"><g stroke="#ff9a1f" stroke-width="3" fill="none" stroke-linecap="round"><line x1="20" y1="65" x2="50" y2="65"/><line x1="20" y1="60" x2="50" y2="60"/><line x1="50" y1="62" x2="80" y2="40"/></g><circle cx="20" cy="62" r="7" fill="#ffb066"/><circle cx="50" cy="62" r="7" fill="#ffb066"/><circle cx="80" cy="40" r="7" fill="#ffb066"/></svg>
+          <h3>Alchene <span>(nesaturate)</span></h3>
+          <p>Conțin cel puțin o legătură dublă C=C. Formulă generală C<sub>n</sub>H<sub>2n</sub>. Ex: etenă, propenă — materii prime esențiale pentru petrochimie.</p>
+        </div>
+        <div class="type-card">
+          <svg class="mol-icon" viewBox="0 0 100 100"><g stroke="#ff9a1f" stroke-width="3" fill="none" stroke-linecap="round"><line x1="20" y1="55" x2="55" y2="55"/><line x1="20" y1="50" x2="55" y2="50"/><line x1="20" y1="60" x2="55" y2="60"/><line x1="55" y1="55" x2="80" y2="35"/></g><circle cx="20" cy="55" r="7" fill="#ffb066"/><circle cx="55" cy="55" r="7" fill="#ffb066"/><circle cx="80" cy="35" r="7" fill="#ffb066"/></svg>
+          <h3>Alchine <span>(nesaturate)</span></h3>
+          <p>Conțin cel puțin o legătură triplă C≡C. Formulă generală C<sub>n</sub>H<sub>2n-2</sub>. Ex: acetilenă — folosită la sudură și în sinteze chimice.</p>
+        </div>
+        <div class="type-card">
+          <svg class="mol-icon" viewBox="0 0 100 100"><polygon points="50,15 78,32 78,68 50,85 22,68 22,32" fill="none" stroke="#ff9a1f" stroke-width="3"/><circle cx="50" cy="50" r="18" fill="none" stroke="#ffb066" stroke-width="2"/></svg>
+          <h3>Aromatice</h3>
+          <p>Structuri ciclice cu electroni delocalizați, derivate din inelul benzenic (C₆H₆). Ex: benzen, toluen, xilen — folosite pe scară largă în industria chimică.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEGISLATIE -->
+  <section class="section" id="legislatie">
+    <div class="section-inner">
+      <p class="section-kicker">03 — Cadru legal</p>
+      <h2 class="section-title">Legislație</h2>
+      <p class="section-lead">Explorarea, exploatarea și comercializarea hidrocarburilor sunt reglementate atât la nivel național, cât și european, pentru a asigura siguranța operațiunilor, protecția mediului și colectarea corectă a redevențelor.</p>
+
+      <div class="legal-grid">
+        <div class="legal-col">
+          <h3 class="legal-col-title"><span class="flag">🇷🇴</span> Legislație românească</h3>
+          <ul class="legal-list">
+            <li>
+              <strong>Legea petrolului nr. 238/2004</strong>
+              <p>Cadrul juridic general pentru operațiunile petroliere din România: acorduri petroliere, redevențe, drepturi și obligații ale titularilor.</p>
+            </li>
+            <li>
+              <strong>Legea minelor nr. 85/2003</strong>
+              <p>Reglementează activitățile miniere, aplicabilă și resurselor minerale asociate exploatării hidrocarburilor.</p>
+            </li>
+            <li>
+              <strong>Legea nr. 256/2018</strong>
+              <p>Măsuri privind operațiunile petroliere offshore în perimetrele din Marea Neagră, inclusiv taxa specifică asupra veniturilor suplimentare (\"legea offshore\").</p>
+            </li>
+            <li>
+              <strong>ANRM — Agenția Națională pentru Resurse Minerale</strong>
+              <p>Autoritatea competentă care gestionează concesionarea și monitorizarea activităților de explorare-exploatare a hidrocarburilor.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="legal-col">
+          <h3 class="legal-col-title"><span class="flag">🇪🇺</span> Legislație europeană</h3>
+          <ul class="legal-list">
+            <li>
+              <strong>Directiva 94/22/CE</strong>
+              <p>Stabilește condițiile de acordare și folosire a autorizațiilor de prospectare, explorare și extracție a hidrocarburilor în statele membre.</p>
+            </li>
+            <li>
+              <strong>Directiva 2013/30/UE</strong>
+              <p>Reglementează siguranța operațiunilor petroliere și gaziere offshore, impunând standarde stricte de prevenire a accidentelor majore.</p>
+            </li>
+            <li>
+              <strong>Regulamentul (UE) 2018/1999</strong>
+              <p>Cadrul de guvernanță al uniunii energetice și acțiunii climatice, cu implicații directe asupra strategiilor naționale privind hidrocarburile.</p>
+            </li>
+            <li>
+              <strong>Pactul Verde European</strong>
+              <p>Politică-cadru ce orientează tranziția energetică și impune reguli tot mai stricte privind emisiile asociate hidrocarburilor.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section class="section section-alt" id="galerie">
+    <div class="section-inner">
+      <p class="section-kicker">04 — Vizual</p>
+      <h2 class="section-title">Galerie</h2>
+      <p class="section-lead">Fotografii ale infrastructurii petroliere și ilustrații ale structurilor moleculare specifice industriei hidrocarburilor.</p>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="assets/img/oil-platform.jpg" alt="Platformă de foraj marină" class="gallery-photo" loading="lazy">
+          <figcaption>Platformă de foraj</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="assets/img/refinery-dusk.jpg" alt="Rafinărie de petrol la amurg" class="gallery-photo" loading="lazy">
+          <figcaption>Rafinărie</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="assets/img/oil-barrels.jpg" alt="Butoaie de petrol stivuite" class="gallery-photo" loading="lazy">
+          <figcaption>Butoaie de petrol</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <svg viewBox="0 0 300 220" class="gallery-svg">
+            <rect width="300" height="220" fill="#12151a"/>
+            <g stroke="#ffb066" stroke-width="3" fill="none" stroke-linecap="round">
+              <line x1="150" y1="110" x2="150" y2="60"/>
+              <line x1="150" y1="110" x2="195" y2="135"/>
+              <line x1="150" y1="110" x2="105" y2="135"/>
+              <line x1="150" y1="110" x2="150" y2="160"/>
+            </g>
+            <circle cx="150" cy="110" r="14" fill="#ff7a1a"/>
+            <circle cx="150" cy="60" r="9" fill="#ffb066"/>
+            <circle cx="195" cy="135" r="9" fill="#ffb066"/>
+            <circle cx="105" cy="135" r="9" fill="#ffb066"/>
+            <circle cx="150" cy="160" r="9" fill="#ffb066"/>
+            <text x="150" y="200" text-anchor="middle" fill="#8b9099" font-size="13" font-family="monospace">CH₄ — metan</text>
+          </svg>
+          <figcaption>Structură moleculară</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="assets/img/pipeline.jpg" alt="Conductă industrială de transport" class="gallery-photo" loading="lazy">
+          <figcaption>Conductă de transport</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <svg viewBox="0 0 300 220" class="gallery-svg">
+            <rect width="300" height="220" fill="#12151a"/>
+            <rect x="140" y="80" width="8" height="100" fill="#3a3f47"/>
+            <path d="M144 80 C120 60 160 40 144 15 C175 35 150 55 144 80 Z" fill="#ff7a1a"/>
+            <path d="M144 80 C130 65 150 50 144 30 C160 45 148 60 144 80 Z" fill="#ffd166"/>
+          </svg>
+          <figcaption>Ardere la coș (flare)</figcaption>
+        </figure>
+      </div>
+      <p class="gallery-credit">Fotografii: Pexels (licență gratuită, fără drepturi de autor)</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Realizat ca resursă informativă despre hidrocarburi — origine geologică, clasificare chimică și cadru legislativ.</p>
+  <p class="footer-year">© 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
